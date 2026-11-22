@@ -6,9 +6,14 @@
   <a
     
    [𝓕luffle𓂃🪶](https://fluffle.cc/readmeiguess)
+
+<p align="center">
+  <a
+
+[copycat callout, please read](https://docs.google.com/document/d/1wa1vMcMzsWVxD0U7qL-yKkpBMoe58Bd5aEMI4qc2EJU/edit?usp=drivesdk)
    
    <p align="center">
-  <a
+  <a 
     
   $${\color{#7D6C5A} basic\ dnis\ +\ under16\ iwec}$$
   $${\color{#7D6C5A} i\ block\ and\ hide\ freely 𓈒}$$
